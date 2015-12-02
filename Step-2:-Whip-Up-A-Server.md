@@ -26,4 +26,4 @@ The other relevant code for our server is here:
 
 Now that we have our server listening for data, we need to send it something. 
 
-[NEXT](https://github.com/sakamosa/slack_slash/wiki/Step-2:-Catch-That-Slack)
+[NEXT](https://github.com/sakamosa/slack_slash/wiki/Step-3:-Catch-That-Slack)
