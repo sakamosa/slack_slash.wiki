@@ -27,7 +27,7 @@ My slash command instructs the user to format their message as _/gh title: issue
 
 So we'll take the text portion of this message which is saved in input.text and parse it using ":" as our deliminator. `var reply = (input.text + ": ").split(":");`
 
-string.split returns an array of strings. Since we aren't requiring our user to enter a body for the issue, adding the extra ":  " at the end of our input string ensures we will always have at least two elements in our array.
+string.split returns an array of strings. Since we aren't requiring our user to enter a body for the issue, adding the extra ": " at the end of our input string ensures we will always have at least two elements in our array.
 
 Next we create an object, assigning our first array element to title and the second element to the body. GitHub expects a JSON string  so we wrap it all up with JSON.stringify.
 
@@ -42,22 +42,22 @@ Next we create an object, assigning our first array element to title and the sec
 Put together it looks like this:
 
 `    var reply = (input.text + ": ").split(":");`
-	    `request({`
-	    `"url":"https://api.github.com/repos/" + config.gh_user + "/" + config.gh_repo + "/issues",`
-	    `"method":"POST",`
-  	    `"headers": {"Authorization": "token " + config.gh_token, "User-Agent": config.gh_user},`
-	    `"body": JSON.stringify({title: reply[0], body: reply[1]})`
-  	    `}, function(err, response, body) {`
-	    	    `if (err){`
-		       	    `console.log(err);`
-		    `}`
-		    `else if (response == undefined){`
-			    `gh_response = "Error: Please check the format of your request";`
-		    `}`
-		    `else if(response.statusCode !== 201){`
-			    `gh_response = "Issue not created: " + response.statusCode + ": " + body;`
-		    `}`
-		    `else{`
-			    `gh_response = "New issue successfully created";`
-		    `}`
+    `request({`
+    `"url":"https://api.github.com/repos/" + config.gh_user + "/" + config.gh_repo + "/issues",`
+    `"method":"POST",`
+    `"headers": {"Authorization": "token " + config.gh_token, "User-Agent": config.gh_user},`
+    `"body": JSON.stringify({title: reply[0], body: reply[1]})`
+     `}, function(err, response, body) {`
+    `if (err){`
+    `console.log(err);`
+    `}`
+    `else if (response == undefined){`
+    `gh_response = "Error: Please check the format of your request";`
+    `}`
+    `else if(response.statusCode !== 201){`
+    `gh_response = "Issue not created: " + response.statusCode + ": " + body;`
+    `}`
+    `else{`
+    `gh_response = "New issue successfully created";`
+    `}`
     
