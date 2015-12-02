@@ -1,0 +1,20 @@
+# Slack - GitHub - Waffle.io
+### Create a new card in Waffle through Slack via the GitHub api using JavaScript and Node.js
+
+This project started from a desire to create new Waffle.io cards directly from Slack. The Waffle.io api is not publicly available (for now), but no problem! A Waffle card is really just a GitHub issue in disguise so this how-to will outline a basic implementation to create a new issue in GitHub directly from Slack.
+
+**We’ll Need:**
+* [Slack](https://slack.com/) account (free is fine)
+* [GitHub](https://github.com) account and a repository you can post issues to freely for testing 
+* [Waffle.io](https://waffle.io/) account [optional] 
+
+* Somewhere to host your code. I used a free EC2 instance from AWS  [Amazon Web Services](https://aws.amazon.com/)
+
+* A text editor to write your code.
+
+* [Node.js](https://nodejs.org/en/)
+If you haven’t used Node.js before, I highly recommend using npm to manage any additional Node modules you might need (and you will need them). Here is a great tutorial on getting started with Node and using [Beginners Guide to NPM](npm: http://www.sitepoint.com/beginners-guide-node-package-manager/). 
+
+* [JSON](http://json.org/) (you can install via npm)
+
+Let's get started!
