@@ -23,7 +23,7 @@ If you haven’t used Node.js before, I highly recommend using npm to manage any
 
 **config.json** is our dumping ground for all our personal information. You will need to update it with your own GitHub username, repository and tokens.
 
-The line `var config = require('./config.json'); `in slack_slash.js links this file to the rest of our program. If you rename, be sure to change the name here as well.
+The line `var config = require('./config.json'); `in slack_slash.js links this file to the rest of our program. If you rename it, be sure to change the name here as well.
 
 **slash_slack.js** is where all the heavy lifting is done. I will go through each part of the code in detail, but it is good to have an idea of how it all fits together before we start looking at the individual pieces.  
 
