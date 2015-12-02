@@ -39,43 +39,8 @@ Next we create an object, assigning our first array element to title and the sec
 * “Bad credentials” likely means a problem with your authorization token for GitHub.
 * “Not Found” likely means a problem with your repository name.
 
-Put together it looks like this:
+All of this is sandwiched in our callback function for Slack. After we have parsed and sent the data to GitHub and received their response, we send our reply back to Slack in the gh_response string variable.
 
-`    var reply = (input.text + ": ").split(":");`
-    
-    `request({`
-    
-    `"url":"https://api.github.com/repos/" + config.gh_user + "/" + config.gh_repo + "/issues",`
-    
-    `"method":"POST",`
-    
-    `"headers": {"Authorization": "token " + config.gh_token, "User-Agent": config.gh_user},`
-    
-    `"body": JSON.stringify({title: reply[0], body: reply[1]})`
-    
-     `}, function(err, response, body) {`
-    
-    `if (err){`
-    
-    `console.log(err);`
-    
-    `}`
-    
-    `else if (response == undefined){`
-    
-    `gh_response = "Error: Please check the format of your request";`
-    
-    `}`
-    
-    `else if(response.statusCode !== 201){`
-    
-    `gh_response = "Issue not created: " + response.statusCode + ": " + body;`
-    
-    `}`
-    
-    `else{`
-    
-    `gh_response = "New issue successfully created";`
-    
-    `}`
-    
+Ready to check it out?
+
+[NEXT](https://github.com/sakamosa/slack_slash/wiki/Step-5-Unleash-The-Magic)  
