@@ -20,7 +20,10 @@ If you haven’t used Node.js before, I highly recommend using npm to manage any
 * [JSON](http://json.org/) (you can install via npm)
 
 Before we get started, take a look at the two files in the repository: 
+
 **config.json** is our dumping ground for all our personal information. You will need to update it with your own GitHub username, repository and tokens.
+
 **slash_slack.js** is where all the heavy lifting is done. I will go through each part of the code in detail, but it is good to have an idea of how it all fits together before we start looking at the individual pieces.  
+
 
 [NEXT](https://github.com/sakamosa/slack_slash/wiki/Step-1:-Create-Our-Slack-Slash-Command)
