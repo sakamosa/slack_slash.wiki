@@ -1,1 +1,1 @@
-Sara Sakamoto [CS290] How-To Fall 2015
+sakamosa [CS290] How-To Fall 2015
