@@ -19,7 +19,7 @@ If you haven’t used Node.js before, I highly recommend using npm to manage any
 
 * [JSON](http://json.org/) (you can install via npm)
 
-Before we get started, take a look at the two files in the repository: 
+* The Code 
 
 **config.json** is our dumping ground for all our personal information. You will need to update it with your own GitHub username, repository and tokens.
 
