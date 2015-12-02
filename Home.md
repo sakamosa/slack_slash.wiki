@@ -5,7 +5,9 @@ This project started from a desire to create new Waffle.io cards directly from S
 
 **We’ll Need:**
 * [Slack](https://slack.com/) account (free is fine)
-* [GitHub](https://github.com) account and a repository you can post issues to freely for testing 
+* [GitHub](https://github.com) account and a repository you can post issues to freely for testing.
+You will need an access token to create a new issue. [Create a Token](https://help.github.com/articles/creating-an-access-token-for-command-line-use/). Hold on to this, it will go in the config.json file.
+
 * [Waffle.io](https://waffle.io/) account [optional] 
 
 * Somewhere to host your code. I used a free EC2 instance from AWS  [Amazon Web Services](https://aws.amazon.com/)
