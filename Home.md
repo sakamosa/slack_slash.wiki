@@ -15,7 +15,7 @@ You will need an access token to create a new issue. [Create a Token](https://he
 * A text editor to write your code.
 
 * [Node.js](https://nodejs.org/en/)
-If you haven’t used Node.js before, I highly recommend using npm to manage any additional Node modules you might need (and you will need them). Here is a great tutorial on getting started with Node and using [Beginners Guide to NPM](npm: http://www.sitepoint.com/beginners-guide-node-package-manager/). 
+If you haven’t used Node.js before, I highly recommend using npm to manage any additional Node modules you might need (and you will need them). Here is a great tutorial on getting started with Node and using [Beginners Guide to NPM](http://www.sitepoint.com/beginners-guide-node-package-manager/). 
 
 * [JSON](http://json.org/) (you can install via npm)
 
