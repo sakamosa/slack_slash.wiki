@@ -2,7 +2,9 @@ When our custom slack command is entered in our channel, Slack sends data in x-w
  
 
 We need a way to work with that data, so we will add another module: jsuri to help us parse it.
+
 You can install it through npm and we’ll add it to our program with “require” again.
+
 `var Uri = require('jsuri');`
 
 Let’s look at how we “catch” this data in our code.
