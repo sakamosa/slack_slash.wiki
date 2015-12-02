@@ -25,4 +25,4 @@ Now we’re ready to configure our command.
 
 Save and let’s move on!
 
-[NEXT](https://github.com/sakamosa/slack_slash/wiki/Step-2:-Whip-Up-A-Server
+[NEXT](https://github.com/sakamosa/slack_slash/wiki/Step-2:-Whip-Up-A-Server)
