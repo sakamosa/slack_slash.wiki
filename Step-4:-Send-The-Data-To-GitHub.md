@@ -43,4 +43,4 @@ All of this is sandwiched in our callback function for Slack. After we have pars
 
 Ready to check it out?
 
-[NEXT](https://github.com/sakamosa/slack_slash/wiki/Step-5-Unleash-The-Magic)  
+[NEXT](https://github.com/sakamosa/slack_slash/wiki/Step-5:-Unleash-The-Magic)  
