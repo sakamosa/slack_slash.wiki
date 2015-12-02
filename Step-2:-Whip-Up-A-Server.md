@@ -1,6 +1,6 @@
 We are going to use the http module of Node.js to make ourselves a server. 
 
-First, you will need to install the http module. If you are unsure how to do that, refer to the npm documentation on the HOME page. 
+First, you will need to install the http module. If you are unsure how to do that, refer to the npm documentation in the sidebar.
 
 In our code, we are telling the program that we will be using the http module with this line:
 
